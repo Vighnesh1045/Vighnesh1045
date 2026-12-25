@@ -1,7 +1,7 @@
 <h1 align="center">Vighnesh Mhatre</h1>
 
 <p align="center">
-  Data Engineer &nbsp;<br>>
+  Data Engineer &nbsp;<br>
   Mumbai, India
 </p>
 
