@@ -1,7 +1,7 @@
 <h1 align="center">Vighnesh Mhatre</h1>
 
 <p align="center">
-  Data Engineer &nbsp;·&nbsp; SQL &nbsp;·&nbsp; Python &nbsp;·&nbsp; FastAPI &nbsp;·&nbsp; Power BI<br>
+  Data Engineer &nbsp;·&nbsp;<br>
   Mumbai, India
 </p>
 
