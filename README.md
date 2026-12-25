@@ -23,8 +23,7 @@
 
 ## About
 
-I work at the intersection of backend engineering and data science. My focus is on production-grade data pipelines, idempotent ETL systems, and turning messy operational data into decisions people can act on. I care about measurable outcomes — zero-failure migration pilots, geocoding coverage rates, and dashboards that surface the right number at the right moment.
-
+I work at the intersection of backend engineering and data science. My focus is on production-grade data pipelines, ETL systems, data Infrastructure and turning messy operational data into decisions people can act on. I care about measurable outcomes.
 ---
 
 ## Featured Projects
